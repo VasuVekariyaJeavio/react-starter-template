@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ===========================
+   Color Variables
+   =========================== */
+
+:root {
+  --primary-color: #007bff;
+  --secondary-color: #6c757d;
+  --success-color: #28a745;
+  --danger-color: #dc3545;
+  --warning-color: #ffc107;
+}
+
+/* ===========================
+   Theme Variables
+   =========================== */
+
+[data-theme='light'] {
+  --background-color: #ffffff;
+  --text-color: #000000;
+  --primary-color: #6200ee;
+  --secondary-color: #03dac6;
+}
+
+[data-theme='dark'] {
+  --background-color: #121212;
+  --text-color: #ffffff;
+  --primary-color: #bb86fc;
+  --secondary-color: #03dac6;
+}
+
+/* ===========================
+   Animations
+   =========================== */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* ===========================
+   Base Styles
+   =========================== */
+
+@layer base {
+  body {
+    @apply m-0 p-0 box-border font-sans;
+  }
+}

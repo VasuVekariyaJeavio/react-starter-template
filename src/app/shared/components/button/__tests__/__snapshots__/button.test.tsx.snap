@@ -1,0 +1,57 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Button component > should match snapshot for disabled button 1`] = `
+<DocumentFragment>
+  <button
+    class="inline-flex items-center justify-center rounded border-0 cursor-pointer transition-all duration-200 font-sans bg-primary text-white hover:bg-primary-hover disabled:bg-[#e0e0e0] disabled:text-[#a0a0a0] disabled:cursor-not-allowed disabled:pointer-events-none py-2.5 px-5 text-base"
+    disabled=""
+    type="button"
+  >
+    Disabled Button
+  </button>
+</DocumentFragment>
+`;
+
+exports[`Button component > should match snapshot for large button 1`] = `
+<DocumentFragment>
+  <button
+    class="inline-flex items-center justify-center rounded border-0 cursor-pointer transition-all duration-200 font-sans bg-primary text-white hover:bg-primary-hover disabled:bg-[#e0e0e0] disabled:text-[#a0a0a0] disabled:cursor-not-allowed disabled:pointer-events-none py-3.5 px-7 text-xl"
+    type="button"
+  >
+    Large Button
+  </button>
+</DocumentFragment>
+`;
+
+exports[`Button component > should match snapshot for primary button 1`] = `
+<DocumentFragment>
+  <button
+    class="inline-flex items-center justify-center rounded border-0 cursor-pointer transition-all duration-200 font-sans bg-primary text-white hover:bg-primary-hover disabled:bg-[#e0e0e0] disabled:text-[#a0a0a0] disabled:cursor-not-allowed disabled:pointer-events-none py-2.5 px-5 text-base"
+    type="button"
+  >
+    Primary Button
+  </button>
+</DocumentFragment>
+`;
+
+exports[`Button component > should match snapshot for secondary button 1`] = `
+<DocumentFragment>
+  <button
+    class="inline-flex items-center justify-center rounded border-0 cursor-pointer transition-all duration-200 font-sans bg-secondary text-white hover:bg-secondary-hover disabled:bg-[#e0e0e0] disabled:text-[#a0a0a0] disabled:cursor-not-allowed disabled:pointer-events-none py-2.5 px-5 text-base"
+    type="button"
+  >
+    Secondary Button
+  </button>
+</DocumentFragment>
+`;
+
+exports[`Button component > should match snapshot for small button 1`] = `
+<DocumentFragment>
+  <button
+    class="inline-flex items-center justify-center rounded border-0 cursor-pointer transition-all duration-200 font-sans bg-primary text-white hover:bg-primary-hover disabled:bg-[#e0e0e0] disabled:text-[#a0a0a0] disabled:cursor-not-allowed disabled:pointer-events-none py-1.5 px-3 text-[0.85rem]"
+    type="button"
+  >
+    Small Button
+  </button>
+</DocumentFragment>
+`;
